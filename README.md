@@ -1,7 +1,7 @@
 # Keyboard interaction in React Native
 - This Repo is testing purpose for the keyboard interaction in react native using third party libraries like react-native-keyboard-aware-scroll-view.
 
-#### Prerequisite:
+#### Prerequisite: 
 
 1. Node.js: React Native is built using JavaScript, and you will need to have Node.js installed to use the React Native command-line tools. You can download the latest version of Node.js from the official website (https://nodejs.org/) or through a package manager such as Homebrew (https://brew.sh/) on macOS.
 2. Watchman: Watchman is a file watching service that is used by React Native to detect changes in your code and automatically rebuild and reload the app. You can install Watchman using Homebrew by running the following command:
